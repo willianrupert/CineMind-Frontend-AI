@@ -1,0 +1,5 @@
+{
+  "name": "CineMind: AI Movie Recommender",
+  "description": "An AI-powered movie recommender. Input your mood, a genre, or a favorite movie, and CineMind will suggest the perfect film for you to watch.",
+  "requestFramePermissions": []
+}
